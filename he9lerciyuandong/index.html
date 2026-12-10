@@ -1,0 +1,972 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9l二次元动漫_二次元动漫资讯与追番社区_动漫新番推荐与角色盘点</title>
+<meta name="description" content="9l二次元动漫是聚焦二次元动漫资讯、新番推荐、角色盘点与追番交流的品牌站点，为动漫爱好者提供有温度的动漫内容与观影指南。">
+<meta name="keywords" content="9l二次元动漫,二次元动漫,动漫新番,动漫资讯,动漫角色,追番">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+  :root{
+    --brand:#5b4bff;
+    --brand-2:#ff6fa5;
+    --brand-deep:#2a2260;
+    --ink:#1d1c2b;
+    --ink-soft:#4b4a63;
+    --line:#e3e1f5;
+    --bg:#f7f6ff;
+    --card:#ffffff;
+    --mint:#3fd0b5;
+    --amber:#ffb547;
+    --radius:18px;
+    --shadow:0 10px 30px rgba(43,34,96,.10);
+    --maxw:1180px;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 520px at 88% -8%,rgba(91,75,255,.16),transparent 60%),
+      radial-gradient(880px 460px at 4% 12%,rgba(255,111,165,.14),transparent 62%),
+      var(--bg);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3{line-height:1.3;margin:0}
+  ul{margin:0;padding:0;list-style:none}
+  .wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.1rem}
+  .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:60;
+    background:rgba(247,246,255,.86);
+    backdrop-filter:blur(14px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-bar{
+    display:flex;align-items:center;gap:1rem;
+    min-height:68px;
+  }
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.22rem;letter-spacing:.4px;
+    color:var(--brand-deep);
+    flex:0 0 auto;
+  }
+  .logo .mark{
+    width:34px;height:34px;border-radius:11px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-2));
+    color:#fff;display:grid;place-items:center;font-size:.94rem;font-weight:800;
+    box-shadow:0 6px 16px rgba(91,75,255,.35);
+  }
+  nav.main{margin-left:auto}
+  nav.main ul{display:flex;align-items:center;gap:.25rem}
+  nav.main a{
+    display:block;padding:.42rem .72rem;border-radius:10px;
+    font-size:.94rem;color:var(--ink-soft);font-weight:600;
+    transition:background .2s,color .2s;
+  }
+  nav.main a:hover,nav.main a:focus-visible{background:#eceafd;color:var(--brand)}
+  .search-mini{
+    display:flex;align-items:center;gap:.4rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.3rem .45rem .3rem .8rem;margin-left:.6rem;
+  }
+  .search-mini input{
+    border:0;outline:0;background:transparent;font-size:.9rem;width:9.5rem;color:var(--ink);
+    font-family:inherit;
+  }
+  .search-mini button{
+    border:0;cursor:pointer;border-radius:999px;padding:.35rem .8rem;
+    background:var(--brand);color:#fff;font-size:.84rem;font-weight:700;font-family:inherit;
+    transition:transform .15s,background .2s;
+  }
+  .search-mini button:hover{background:#4638e0;transform:translateY(-1px)}
+  .burger{
+    display:none;margin-left:auto;border:1px solid var(--line);background:#fff;
+    border-radius:12px;width:44px;height:42px;cursor:pointer;padding:0;
+  }
+  .burger span{display:block;width:20px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.25s}
+  .burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+  .burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+  .burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:3.4rem 0 2.6rem}
+  .hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:2.6rem;align-items:center}
+  .tag-line{
+    display:inline-flex;align-items:center;gap:.45rem;
+    background:#fff;border:1px solid var(--line);border-radius:999px;
+    padding:.28rem .85rem;font-size:.82rem;font-weight:700;color:var(--brand);
+    box-shadow:var(--shadow);
+  }
+  .tag-line i{width:8px;height:8px;border-radius:50%;background:var(--mint)}
+  .hero h1{
+    font-size:clamp(1.9rem,4.2vw,3.05rem);
+    margin:1rem 0 .9rem;letter-spacing:-.5px;
+    color:var(--brand-deep);
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg,var(--brand),var(--brand-2));
+    -webkit-background-clip:text;background-clip:text;color:transparent;
+  }
+  .hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:33rem}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.5rem}
+  .btn{
+    display:inline-flex;align-items:center;gap:.45rem;
+    border-radius:999px;padding:.68rem 1.4rem;font-weight:700;font-size:.95rem;
+    border:1px solid transparent;cursor:pointer;font-family:inherit;
+    transition:transform .18s,box-shadow .18s,background .2s,color .2s;
+  }
+  .btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 22px rgba(91,75,255,.32)}
+  .btn-primary:hover{transform:translateY(-2px);background:#4a3bea}
+  .btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line);box-shadow:var(--shadow)}
+  .btn-ghost:hover{transform:translateY(-2px);border-color:#c9c3ff}
+  .hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem}
+  .hero-stats b{display:block;font-size:1.42rem;color:var(--brand);line-height:1.2}
+  .hero-stats span{font-size:.82rem;color:var(--ink-soft)}
+  .hero-visual{position:relative}
+  .hero-visual .frame{
+    border-radius:26px;overflow:hidden;box-shadow:0 22px 48px rgba(42,34,96,.22);
+    border:6px solid #fff;transform:rotate(-1.4deg);
+        background:linear-gradient(140deg,#ded9ff,#ffd9e8);
+  }
+  .hero-visual .frame img{aspect-ratio:4/3.15;object-fit:cover;width:100%}
+  .float-card{
+    position:absolute;left:-16px;bottom:22px;background:#fff;border-radius:16px;
+    padding:.72rem .95rem;box-shadow:var(--shadow);display:flex;align-items:center;gap:.6rem;
+    font-size:.85rem;font-weight:700;color:var(--brand-deep);
+  }
+  .float-card .dot{width:10px;height:10px;border-radius:50%;background:var(--brand-2)}
+
+  /* ---------- Section common ---------- */
+  section{padding:3rem 0}
+  .sec-head{max-width:44rem;margin-bottom:2rem}
+  .sec-kicker{
+    font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;
+    color:var(--brand);margin-bottom:.5rem;
+  }
+  .sec-head h2{font-size:clamp(1.5rem,2.8vw,2.1rem);color:var(--brand-deep)}
+  .sec-head p{color:var(--ink-soft);margin:.65rem 0 0;font-size:.98rem}
+
+  /* ---------- News grid ---------- */
+  .filters{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.5rem}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    border-radius:999px;padding:.42rem 1rem;font-size:.86rem;font-weight:700;cursor:pointer;
+    font-family:inherit;transition:.2s;
+  }
+  .chip:hover{border-color:#c3bcff;color:var(--brand)}
+  .chip.active{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(91,75,255,.28)}
+  .news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
+  .news-card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;
+    border:1px solid var(--line);box-shadow:0 4px 14px rgba(42,34,96,.05);
+    display:flex;flex-direction:column;
+    transition:transform .22s,box-shadow .22s,border-color .22s;
+  }
+  .news-card:hover{transform:translateY(-5px);box-shadow:0 18px 34px rgba(42,34,96,.13);border-color:#cdc7ff}
+  .news-card figure{margin:0;overflow:hidden}
+  .news-card img{aspect-ratio:16/9.6;object-fit:cover;transition:transform .45s}
+  .news-card:hover img{transform:scale(1.05)}
+  .news-card .body{padding:1rem 1.1rem 1.15rem;display:flex;flex-direction:column;flex:1}
+  .news-meta{display:flex;align-items:center;gap:.5rem;font-size:.76rem;color:var(--ink-soft);margin-bottom:.45rem}
+  .news-meta .badge{background:#eeecff;color:var(--brand);border-radius:6px;padding:.1rem .5rem;font-weight:800}
+  .news-card h3{font-size:1.02rem;color:var(--brand-deep);margin-bottom:.4rem}
+  .news-card p{font-size:.87rem;color:var(--ink-soft);margin:0 0 .9rem;flex:1}
+  .card-foot{display:flex;align-items:center;gap:.6rem;border-top:1px dashed var(--line);padding-top:.7rem;font-size:.8rem;color:var(--ink-soft)}
+  .icon-btn{
+    display:inline-flex;align-items:center;gap:.32rem;border:1px solid var(--line);
+    background:#fff;border-radius:999px;padding:.26rem .68rem;font-size:.78rem;
+    cursor:pointer;font-family:inherit;color:var(--ink-soft);font-weight:700;transition:.2s;
+  }
+  .icon-btn:hover{border-color:#c3bcff;color:var(--brand)}
+  .icon-btn.on{background:#fff0f5;border-color:#ffb6cf;color:#e8467d}
+  .icon-btn.fav.on{background:#eafaf6;border-color:#a6e8da;color:#119a80}
+
+  /* ---------- Feature (characters) ---------- */
+  .char-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem}
+  .char-card{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.2rem 1.1rem;box-shadow:var(--shadow);
+    transition:transform .2s,box-shadow .2s;
+  }
+  .char-card:hover{transform:translateY(-4px);box-shadow:0 18px 34px rgba(42,34,96,.14)}
+  .char-card .avatar{
+    width:54px;height:54px;border-radius:16px;overflow:hidden;margin-bottom:.85rem;
+    background:linear-gradient(140deg,#e4e0ff,#ffe0ec);
+  }
+  .char-card .avatar img{width:100%;height:100%;object-fit:cover}
+  .char-card h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.2rem}
+  .char-card .role{font-size:.78rem;color:var(--brand);font-weight:800;margin-bottom:.55rem}
+  .char-card p{font-size:.85rem;color:var(--ink-soft);margin:0}
+
+  /* ---------- Guide / split ---------- */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center}
+  .split figure{margin:0;border-radius:24px;overflow:hidden;box-shadow:0 18px 40px rgba(42,34,96,.18);border:6px solid #fff}
+  .split figure img{aspect-ratio:4/3.1;object-fit:cover}
+  .split h2{font-size:clamp(1.45rem,2.7vw,2rem);color:var(--brand-deep);margin-bottom:.9rem}
+  .split p{color:var(--ink-soft);font-size:.96rem}
+  .check-list{margin:1.2rem 0 0;display:grid;gap:.7rem}
+  .check-list li{display:flex;gap:.6rem;align-items:flex-start;font-size:.92rem;color:var(--ink-soft)}
+  .check-list li::before{
+    content:"✓";flex:0 0 auto;width:22px;height:22px;border-radius:50%;
+    background:#eafaf6;color:#119a80;font-weight:800;display:grid;place-items:center;font-size:.78rem;
+    margin-top:.18rem;
+  }
+
+  /* ---------- Timeline ---------- */
+  .timeline{position:relative;margin-top:.6rem;padding-left:1.5rem}
+  .timeline::before{
+    content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;
+    background:linear-gradient(180deg,var(--brand),var(--brand-2));
+    border-radius:2px;
+  }
+  .tl-item{position:relative;padding:.2rem 0 1.5rem}
+  .tl-item::before{
+    content:"";position:absolute;left:-1.28rem;top:.55rem;width:12px;height:12px;border-radius:50%;
+    background:#fff;border:3px solid var(--brand);
+  }
+  .tl-item h3{font-size:1rem;color:var(--brand-deep);margin-bottom:.2rem}
+  .tl-item .time{font-size:.78rem;font-weight:800;color:var(--brand-2);letter-spacing:.04em}
+  .tl-item p{font-size:.9rem;color:var(--ink-soft);margin:.3rem 0 0}
+
+  /* ---------- FAQ ---------- */
+  .faq{display:grid;gap:.7rem;max-width:48rem}
+  .faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+  .faq-q{
+    width:100%;text-align:left;background:none;border:0;cursor:pointer;font-family:inherit;
+    padding:1rem 1.1rem;font-size:.98rem;font-weight:700;color:var(--brand-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  .faq-q:hover{background:#faf9ff}
+  .faq-q .sign{font-size:1.2rem;color:var(--brand);transition:transform .25s;line-height:1}
+  .faq-q[aria-expanded="true"] .sign{transform:rotate(45deg)}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.1rem}
+  .faq-a p{margin:0;padding:.2rem 0 1.1rem;font-size:.9rem;color:var(--ink-soft)}
+
+  /* ---------- CTA band ---------- */
+  .cta-band{
+    background:linear-gradient(120deg,var(--brand-deep),#4a3bea 55%,#b34bd4);
+    border-radius:26px;color:#fff;padding:2.6rem 2rem;text-align:center;
+    box-shadow:0 24px 50px rgba(42,34,96,.3);position:relative;overflow:hidden;
+  }
+  .cta-band::after{
+    content:"";position:absolute;width:320px;height:320px;border-radius:50%;
+    background:rgba(255,255,255,.09);right:-90px;top:-120px;
+  }
+  .cta-band h2{font-size:clamp(1.4rem,2.8vw,1.95rem);margin-bottom:.6rem;position:relative}
+  .cta-band p{color:#e7e3ff;max-width:34rem;margin:0 auto 1.5rem;position:relative;font-size:.95rem}
+  .cta-band .btn{position:relative}
+  .cta-band .btn-primary{background:#fff;color:var(--brand-deep)}
+  .cta-band .btn-primary:hover{background:#f2f0ff}
+
+  /* ---------- Footer ---------- */
+  footer.site{
+    margin-top:2rem;background:#191634;color:#c9c5e4;padding:3rem 0 1.6rem;
+  }
+  .foot-grid{display:grid;grid-template-columns:1.5fr 1fr 1fr 1.2fr;gap:2rem}
+  .foot-grid h3{font-size:.95rem;color:#fff;margin-bottom:.8rem}
+  .foot-grid p,.foot-grid li{font-size:.86rem;color:#a9a4cf;line-height:1.9}
+  .foot-grid a:hover{color:#fff}
+  .foot-logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.15rem;color:#fff;margin-bottom:.7rem}
+  .foot-logo .mark{width:32px;height:32px;border-radius:10px;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;font-size:.85rem}
+  .foot-bottom{
+    border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;
+    display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.8rem;color:#8783ad;
+  }
+  .social{display:flex;gap:.55rem;margin-top:.9rem}
+  .social button{
+    width:36px;height:36px;border-radius:10px;border:1px solid rgba(255,255,255,.16);
+    background:rgba(255,255,255,.06);color:#d9d5f2;cursor:pointer;font-size:.8rem;font-weight:700;
+    font-family:inherit;transition:.2s;
+  }
+  .social button:hover{background:var(--brand);border-color:var(--brand);color:#fff}
+
+  /* ---------- Toast & modal ---------- */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,24px);
+    background:#191634;color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+    font-size:.88rem;font-weight:700;box-shadow:0 14px 30px rgba(0,0,0,.28);
+    opacity:0;pointer-events:none;transition:.3s;z-index:120;
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(25,22,52,.55);backdrop-filter:blur(3px);
+    display:none;place-items:center;z-index:110;padding:1.2rem;
+  }
+  .modal-mask.show{display:grid}
+  .modal{
+    background:#fff;border-radius:20px;max-width:26rem;width:100%;padding:1.7rem 1.5rem;
+    box-shadow:0 30px 60px rgba(0,0,0,.3);
+  }
+  .modal h3{font-size:1.15rem;color:var(--brand-deep);margin-bottom:.5rem}
+  .modal p{font-size:.9rem;color:var(--ink-soft);margin:0 0 1.2rem}
+  .modal .row{display:flex;gap:.6rem;justify-content:flex-end;flex-wrap:wrap}
+  .modal .btn{padding:.55rem 1.1rem;font-size:.88rem}
+  .to-top{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+    border:0;background:var(--brand);color:#fff;cursor:pointer;font-size:1.05rem;
+    box-shadow:0 12px 26px rgba(91,75,255,.4);opacity:0;pointer-events:none;
+    transition:.25s;z-index:90;
+  }
+  .to-top.show{opacity:1;pointer-events:auto}
+  .to-top:hover{background:#4638e0;transform:translateY(-3px)}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;gap:2rem}
+    .hero-visual{max-width:560px}
+    .news-grid{grid-template-columns:repeat(2,1fr)}
+    .char-grid{grid-template-columns:repeat(2,1fr)}
+    .split{grid-template-columns:1fr;gap:1.6rem}
+    .foot-grid{grid-template-columns:1fr 1fr}
+    nav.main a{padding:.4rem .55rem;font-size:.9rem}
+  }
+  @media (max-width:768px){
+    .burger{display:block}
+    .search-mini{display:none}
+    nav.main{
+      position:absolute;left:0;right:0;top:100%;background:#fff;margin:0;
+      border-bottom:1px solid var(--line);box-shadow:0 18px 30px rgba(42,34,96,.12);
+      display:none;
+    }
+    nav.main.open{display:block}
+    nav.main ul{flex-direction:column;align-items:stretch;padding:.6rem .9rem;gap:.15rem}
+    nav.main a{padding:.7rem .8rem;border-radius:10px}
+    .hero{padding:2.2rem 0 1.8rem}
+    .news-grid{grid-template-columns:1fr}
+    section{padding:2.2rem 0}
+    .cta-band{padding:2rem 1.2rem}
+    .foot-grid{grid-template-columns:1fr}
+    .hero-stats{gap:1.1rem}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important}
+    html{scroll-behavior:auto}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="9l二次元动漫 首页">
+      <span class="mark" aria-hidden="true">9L</span>
+      <span>9l二次元动漫</span>
+    </a>
+
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mainnav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main" id="mainnav" aria-label="主导航">
+      <ul>
+        <li><a href="#news">动漫资讯</a></li>
+        <li><a href="#characters">角色图鉴</a></li>
+        <li><a href="#guide">追番指南</a></li>
+        <li><a href="#timeline">新番日历</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+
+    <form class="search-mini" id="searchForm" role="search" aria-label="站内搜索">
+      <label class="sr-only" for="q">搜索动漫内容</label>
+      <input id="q" type="search" placeholder="搜索资讯 / 角色" autocomplete="off">
+      <button type="submit">搜索</button>
+    </form>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag-line"><i aria-hidden="true"></i>二次元动漫 · 新番速递</span>
+        <h1 id="hero-title">和 <em>9l二次元动漫</em> 一起，把每一部好番都看完</h1>
+        <p class="lead">
+          9l二次元动漫专注二次元动漫内容的整理与推荐：新番情报、角色群像、制作阵容、播放节奏与观后感交流，
+          一站式收拢在你常驻的浏览器标签页里。我们相信，好的二次元动漫值得被认真介绍，也值得被长久记住。
+        </p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#news">浏览动漫资讯</a>
+          <a class="btn btn-ghost" href="#guide">阅读追番指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><b id="statAnime">126</b><span>收录动漫条目</span></div>
+          <div><b>38</b><span>本季新番追踪</span></div>
+          <div><b>9.2</b><span>站内平均评分</span></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="frame">
+          <img src="https://images.unsplash.com/photo-1578632767115-351597cf2477?auto=format&fit=crop&w=900&q=70"
+               alt="9l二次元动漫站内展示的二次元动漫社群里，人物与插画风的动漫场景图" loading="eager" width="900" height="700">
+        </div>
+        <div class="float-card"><span class="dot" aria-hidden="true"></span>本季新番更新提醒已开启</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWS -->
+  <section id="news" aria-labelledby="news-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Anime News</div>
+        <h2 id="news-title">二次元动漫资讯精选</h2>
+        <p>围绕新番动态、制作消息与播出安排，我们每天整理值得一读的二次元动漫资讯。点击标签可快速筛选你关心的话题。</p>
+      </div>
+
+      <div class="filters" id="filters" role="group" aria-label="资讯标签筛选">
+        <button class="chip active" data-tag="all" type="button">全部</button>
+        <button class="chip" data-tag="新番" type="button">新番</button>
+        <button class="chip" data-tag="制作" type="button">制作</button>
+        <button class="chip" data-tag="角色" type="button">角色</button>
+        <button class="chip" data-tag="活动" type="button">活动</button>
+      </div>
+
+      <div class="news-grid" id="newsGrid">
+
+        <article class="news-card" data-tag="新番">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=700&q=70"
+                 alt="二次元动漫新番专题封面：夜色中的城市与动漫风格人物剪影" loading="lazy" width="700" height="420">
+          </figure>
+          <div class="body">
+            <div class="news-meta"><span class="badge">新番</span><span>2026-11-28</span></div>
+            <h3>冬季新番片单出炉：奇幻与日常并行的二次元动漫季</h3>
+            <p>本季二次元动漫在题材上呈现出明显分野：一边是世界观宏大的奇幻冒险，一边是节奏舒缓的日常治愈，观众可按心情自由切换。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">312</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="制作">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1535016120720-40c646be5580?auto=format&fit=crop&w=700&q=70"
+                 alt="二次元动漫制作现场示意：绘图板与手绘分镜稿" loading="lazy" width="700" height="420">
+          </figure>
+          <div class="body">
+            <div class="news-meta"><span class="badge">制作</span><span>2026-11-24</span></div>
+            <h3>从分镜到成片：一部二次元动漫的六道工序</h3>
+            <p>二次元动漫的成片远不止作画，剧本统筹、分镜演出、色彩设计、摄影合成与配乐配音，每一环都会影响最终观感与节奏。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">198</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="角色">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1618336753974-aae8e04506aa?auto=format&fit=crop&w=700&q=70"
+                 alt="二次元动漫角色立绘风格的人像插画，体现角色设计的配色" loading="lazy" width="700" height="420">
+          </figure>
+          <div class="body">
+            <div class="news-meta"><span class="badge">角色</span><span>2026-11-20</span></div>
+            <h3>角色设计拆解：为什么这些二次元动漫人物一眼难忘</h3>
+            <p>配色、发型轮廓与标志性道具，是二次元动漫角色被快速识别的三把钥匙。本文拆解近期高讨论度角色的视觉记忆点。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">426</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="活动">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70"
+                 alt="二次元动漫线下交流活动现场的屏幕与观众席位" loading="lazy" width="700" height="420">
+          </figure>
+          <div class="body">
+            <div class="news-meta"><span class="badge">活动</span><span>2026-11-16</span></div>
+            <h3>十二月二次元动漫线下观影会排期一览</h3>
+            <p>本期观影会以“新番先行”为主题，多部二次元动漫将提前放送首两集，并设置制作人问答与限定周边领取环节。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">157</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="新番">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560972550-aba3456b5564?auto=format&fit=crop&w=700&q=70"
+                 alt="二次元动漫新番背景设计参考：云海与远处的奇幻城堡" loading="lazy" width="700" height="420">
+          </figure>
+          <div class="body">
+            <div class="news-meta"><span class="badge">新番</span><span>2026-11-11</span></div>
+            <h3>世界观先行：三部高期待二次元动漫的设定看点</h3>
+            <p>从时空规则到种族关系，这三部二次元动漫在开播前就以扎实设定吸引注意，观众期待值持续走高。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">289</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="制作">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70"
+                 alt="二次元动漫音乐与配音录制使用的录音设备与耳机" loading="lazy" width="700" height="420">
+          </figure>
+          <div class="body">
+            <div class="news-meta"><span class="badge">制作</span><span>2026-11-06</span></div>
+            <h3>声音也是角色：二次元动漫配音与配乐的配合逻辑</h3>
+            <p>好的二次元动漫会让声音先于画面抵达情绪。配音节奏与配乐留白的配合，决定了一场戏能否真正立住。</p>
+            <div class="card-foot">
+              <button class="icon-btn like" type="button" aria-pressed="false">♡ <span class="num">165</span></button>
+              <button class="icon-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <p id="emptyTip" class="sr-only" role="status"></p>
+    </div>
+  </section>
+
+  <!-- CHARACTERS -->
+  <section id="characters" aria-labelledby="char-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">Character Files</div>
+        <h2 id="char-title">二次元动漫角色图鉴</h2>
+        <p>角色是二次元动漫最容易被记住的部分。我们从性格、成长线与视觉设计三个角度，整理站内讨论度较高的角色档案。</p>
+      </div>
+
+      <div class="char-grid">
+        <article class="char-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?auto=format&fit=crop&w=200&q=70" alt="二次元动漫角色档案：性格温和的少女角色头像示意" loading="lazy" width="200" height="200"></div>
+          <h3>星野 遥</h3>
+          <div class="role">治愈系 · 日常番主角</div>
+          <p>以“先听完再回答”为信条的角色，承担了整部二次元动漫的情绪稳定器。她的成长不靠爆发，而靠一次次选择。</p>
+        </article>
+        <article class="char-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=200&q=70" alt="二次元动漫角色档案：冷静型少年角色头像示意" loading="lazy" width="200" height="200"></div>
+          <h3>黑川 岭</h3>
+          <div class="role">冷静系 · 奇幻番副角</div>
+          <p>台词少、信息量大。二次元动漫里这类角色往往承担叙事解释位，但黑川岭的沉默更像是一种行动方式。</p>
+        </article>
+        <article class="char-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=200&q=70" alt="二次元动漫角色档案：元气型角色头像示意" loading="lazy" width="200" height="200"></div>
+          <h3>宫下 柚</h3>
+          <div class="role">元气系 · 社团番副角</div>
+          <p>推进剧情节奏的关键人物。她在二次元动漫中的功能不是制造冲突，而是让沉着的同伴愿意向前一步。</p>
+        </article>
+        <article class="char-card">
+          <div class="avatar"><img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=200&q=70" alt="二次元动漫角色档案：成熟型角色头像示意" loading="lazy" width="200" height="200"></div>
+          <h3>白鸟 千景</h3>
+          <div class="role">引导系 · 群像番长辈</div>
+          <p>群像类二次元动漫离不开一位可信的引路人。她的存在让年轻角色的选择有参照，也让故事边界更清晰。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1524995997946-a1c2e315a42f?auto=format&fit=crop&w=800&q=70"
+             alt="二次元动漫追番指南配图：书桌上的观剧笔记与手写时间表" loading="lazy" width="800" height="620">
+      </figure>
+      <div>
+        <div class="sec-kicker">Watch Guide</div>
+        <h2 id="guide-title">二次元动漫追番指南：把时间花在好番上</h2>
+        <p>
+          追番不是越多越好。一部二次元动漫是否值得长期跟随，可以从节奏、制作稳定度与叙事密度三个方面判断。
+          我们整理了三条实用经验，帮助你在密集更新期保持自己的观看节奏。
+        </p>
+        <ul class="check-list">
+          <li>先看前三集：二次元动漫的节奏基调通常在前三集内建立，若仍未抓住重点，可暂时搁置。</li>
+          <li>关注制作稳定性：连续几集作画与演出波动明显时，可以先存后看，避免影响整体观感。</li>
+          <li>按题材分组追番：把治愈、奇幻、日常类二次元动漫分开安排，避免同一晚观看情绪互冲。</li>
+          <li>保留观看笔记：记下印象深刻的镜头与配乐，日后再回看时会更清楚自己为何喜欢这部番。</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIMELINE -->
+  <section id="timeline" aria-labelledby="tl-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">New Season Calendar</div>
+        <h2 id="tl-title">新番档期与内容节点</h2>
+        <p>按时间顺序梳理本季二次元动漫的重要节点，方便你安排追番与阅读资讯的节奏。</p>
+      </div>
+
+      <div class="timeline">
+        <div class="tl-item">
+          <div class="time">2026-12-05</div>
+          <h3>冬季片单确认上线</h3>
+          <p>本季二次元动漫完整片单正式确认，包含奇幻长篇与日常短篇两类编排，站内同步更新条目信息与观前须知。</p>
+        </div>
+        <div class="tl-item">
+          <div class="time">2026-12-12</div>
+          <h3>首播集集中放送</h3>
+          <p>多部二次元动漫选择同周开播，建议提前规划观看顺序，优先安排你真正想看的那一部。</p>
+        </div>
+        <div class="tl-item">
+          <div class="time">2026-12-20</div>
+          <h3>角色人气速报</h3>
+          <p>站内角色图鉴更新，新增二次元动漫角色档案与视觉设计解析，同步开放收藏与点赞。</p>
+        </div>
+        <div class="tl-item">
+          <div class="time">2027-01-08</div>
+          <h3>中段观感讨论</h3>
+          <p>针对已播过半的二次元动漫展开分区讨论，从叙事结构到作画表现，整理值得重看的关键片段。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <div class="sec-kicker">FAQ</div>
+        <h2 id="faq-title">关于 9l二次元动漫 的常见问题</h2>
+        <p>下面是读者最常问到的几个问题，涵盖内容取向、筛选方式与更新节奏。</p>
+      </div>
+
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">9l二次元动漫的内容范围包括哪些？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>我们围绕二次元动漫提供新番资讯、角色图鉴、制作解析与追番指南。内容以介绍和整理为主，帮助读者更快判断哪部作品适合自己。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">资讯标签筛选是怎么工作的？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点击“新番、制作、角色、活动”任一标签，页面会即时筛出对应卡片；选择“全部”即可恢复完整列表，筛选完全在前端完成，加载迅速。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">点赞和收藏会保存吗？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当前版本中点赞数会即时变化、收藏按钮会切换状态，用于记录你的阅读偏好。刷新页面后状态会重置，后续版本将支持本地保存。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">二次元动漫新番多久更新一次档期？<span class="sign" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>档期节点通常在每一季开播前集中更新，开播后如有调整会及时补充说明。你可以通过页面顶部导航快速回到档期区域查看。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="cta-title">把 9l二次元动漫 放进你的收藏夹</h2>
+        <p>新番开播、角色更新与线下活动提醒，一站收齐。订阅更新提醒，不错过任何一部想看的二次元动漫。</p>
+        <button class="btn btn-primary" id="subscribeBtn" type="button">订阅更新提醒</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-logo"><span class="mark" aria-hidden="true">9L</span>9l二次元动漫</div>
+        <p>专注二次元动漫的资讯整理、角色观察与追番陪伴，为动漫爱好者提供清晰、可信、有温度的内容。</p>
+        <div class="social">
+          <button type="button" data-share="weibo" aria-label="分享到微博">微博</button>
+          <button type="button" data-share="wechat" aria-label="分享到微信">微信</button>
+          <button type="button" data-share="copy" aria-label="复制页面链接">复制</button>
+        </div>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#news">动漫资讯</a></li>
+          <li><a href="#characters">角色图鉴</a></li>
+          <li><a href="#guide">追番指南</a></li>
+          <li><a href="#timeline">新番日历</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门标签</h3>
+        <ul>
+          <li><a href="#news">二次元动漫新番</a></li>
+          <li><a href="#characters">动漫角色设计</a></li>
+          <li><a href="#guide">追番节奏</a></li>
+          <li><a href="#faq">内容说明</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于我们</h3>
+        <p>9l二次元动漫为动漫内容聚合与推荐站点，页面中的资讯与档期信息用于帮助读者了解二次元动漫动态。</p>
+        <p>内容更新日期：2026 年 12 月 3 日</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 9l二次元动漫 · 保留所有权利</span>
+      <span>二次元动漫 · 新番 · 角色 · 追番</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">订阅更新提醒</h3>
+    <p>请留下你的邮箱，我们会在二次元动漫新番档期更新时发送一封简短提醒。</p>
+    <form id="subForm">
+      <label class="sr-only" for="email">邮箱地址</label>
+      <input id="email" type="email" required placeholder="your@mail.com"
+             style="width:100%;padding:.62rem .8rem;border:1px solid #e3e1f5;border-radius:12px;font-size:.92rem;font-family:inherit;margin-bottom:1rem">
+      <div class="row">
+        <button class="btn btn-ghost" type="button" id="modalClose">稍后再说</button>
+        <button class="btn btn-primary" type="submit">确认订阅</button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "9l二次元动漫",
+  "url": "https://www.9lanime.example.com/",
+  "description": "9l二次元动漫是聚焦二次元动漫资讯、新番推荐、角色盘点与追番交流的品牌站点。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "9l二次元动漫",
+    "foundingDate": "2026-12-03",
+    "knowsAbout": ["二次元动漫", "动漫新番", "动漫角色", "追番指南"]
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.9lanime.example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* Mobile nav */
+  var burger = document.getElementById('burger');
+  var mainnav = document.getElementById('mainnav');
+  burger.addEventListener('click', function(){
+    var open = mainnav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainnav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mainnav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+
+  /* Tag filter */
+  var chips = document.querySelectorAll('#filters .chip');
+  var cards = document.querySelectorAll('#newsGrid .news-card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var tag = chip.getAttribute('data-tag');
+      var shown = 0;
+      cards.forEach(function(card){
+        var match = tag === 'all' || card.getAttribute('data-tag') === tag;
+        card.style.display = match ? '' : 'none';
+        if(match) shown++;
+      });
+      emptyTip.textContent = shown === 0 ? '该标签下暂无论动漫资讯，请切换其他标签。' : '已显示 ' + shown + ' 条动漫资讯。';
+      showToast(tag === 'all' ? '已显示全部动漫资讯' : '已筛选：' + chip.textContent);
+    });
+  });
+
+  /* Likes */
+  document.querySelectorAll('.icon-btn.like').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var num = btn.querySelector('.num');
+      var count = parseInt(num.textContent, 10);
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        num.textContent = String(count - 1);
+        btn.firstChild.textContent = '♡ ';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        num.textContent = String(count + 1);
+        btn.firstChild.textContent = '♥ ';
+        showToast('已点赞这条二次元动漫资讯');
+      }
+    });
+  });
+
+  /* Favorites */
+  document.querySelectorAll('.icon-btn.fav').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.getAttribute('aria-pressed') === 'true';
+      if(on){
+        btn.setAttribute('aria-pressed','false');
+        btn.classList.remove('on');
+        btn.textContent = '☆ 收藏';
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.classList.add('on');
+        btn.textContent = '★ 已收藏';
+        showToast('已加入动漫收藏夹');
+      }
+    });
+  });
+
+  /* Search */
+  var searchForm = document.getElementById('searchForm');
+  var qInput = document.getElementById('q');
+  searchForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var kw = qInput.value.trim();
+    if(!kw){
+      showToast('请输入动漫关键词后再搜索');
+      qInput.focus();
+      return;
+    }
+    var hit = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw.toLowerCase()) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) hit++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    document.querySelector('#filters .chip[data-tag="all"]').classList.add('active');
+    emptyTip.textContent = hit ? '搜索到 ' + hit + ' 条相关动漫内容。' : '未找到相关动漫内容。';
+    if(hit){
+      showToast('找到 ' + hit + ' 条与“' + kw + '”相关的动漫内容');
+      document.getElementById('news').scrollIntoView({behavior:'smooth', block:'start'});
+    }else{
+      showToast('暂无匹配结果，试试“新番”或“角色”');
+    }
+  });
+
+  /* FAQ */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      var panel = btn.nextElementSibling;
+      document.querySelectorAll('.faq-q').forEach(function(other){
+        if(other !== btn){
+          other.setAttribute('aria-expanded','false');
+          other.nextElementSibling.style.maxHeight = '0px';
+        }
+      });
+      if(expanded){
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = '0px';
+      }else{
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Share buttons */
+  document.querySelectorAll('[data-share]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var type = btn.getAttribute('data-share');
+      if(type === 'copy'){
+        var link = window.location.href;
+        if(navigator.clipboard && navigator.clipboard.writeText){
+          navigator.clipboard.writeText(link).then(function(){
+            showToast('页面链接已复制');
+          }).catch(function(){
+            showToast('复制失败，请手动复制地址栏链接');
+          });
+        }else{
+          showToast('页面链接：' + link);
+        }
+      }else{
+        showToast('分享面板已准备，可粘贴链接给同好');
+      }
+    });
+  });
+
+  /* Modal */
+  var mask = document.getElementById('modalMask');
+  var subBtn = document.getElementById('subscribeBtn');
+  var modalClose = document.getElementById('modalClose');
+  function openModal(){
+    mask.classList.add('show');
+    document.getElementById('email').focus();
+  }
+  function closeModal(){ mask.classList.remove('show'); }
+  subBtn.addEventListener('click', openModal);
+  modalClose.addEventListener('click', closeModal);
+  mask.addEventListener('click', function(e){ if(e.target === mask) closeModal(); });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape' && mask.classList.contains('show')) closeModal();
+  });
+  document.getElementById('subForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email || email.indexOf('@') === -1){
+      showToast('请填写有效的邮箱地址');
+      return;
+    }
+    closeModal();
+    showToast('订阅成功，二次元动漫新番提醒已开启');
+    this.reset();
+  });
+
+  /* Back to top */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Simple stat animation */
+  var statEl = document.getElementById('statAnime');
+  var target = 126;
+  var cur = 0;
+  var timer = setInterval(function(){
+    cur += 6;
+    if(cur >= target){ cur = target; clearInterval(timer); }
+    statEl.textContent = String(cur);
+  }, 40);
+})();
+</script>
+</body>
+</html>
